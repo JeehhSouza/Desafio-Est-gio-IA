@@ -1,0 +1,236 @@
+[
+    {
+        "cliente_id": "CLI-014",
+        "resultado": {
+            "historico": {
+                "total_transacionado": 80629.99,
+                "qtde_operacoes": 11,
+                "canais_usados": {
+                    "pix": 4,
+                    "ted": 4,
+                    "boleto": 2,
+                    "cartao": 1
+                }
+            },
+            "operacoes_dia": null,
+            "perfil_canal": {
+                "pix": 0.36363636363636365,
+                "ted": 0.36363636363636365,
+                "boleto": 0.18181818181818182,
+                "cartao": 0.09090909090909091
+            }
+        }
+    },
+    {
+        "cliente_id": "CLI-026",
+        "resultado": {
+            "historico": {
+                "total_transacionado": 54729.28,
+                "qtde_operacoes": 12,
+                "canais_usados": {
+                    "especie": 5,
+                    "pix": 2,
+                    "boleto": 2,
+                    "cartao": 2,
+                    "ted": 1
+                }
+            },
+            "operacoes_dia": null,
+            "perfil_canal": {
+                "especie": 0.4166666666666667,
+                "pix": 0.16666666666666666,
+                "boleto": 0.16666666666666666,
+                "cartao": 0.16666666666666666,
+                "ted": 0.08333333333333333
+            }
+        }
+    },
+    {
+        "cliente_id": "CLI-023",
+        "resultado": {
+            "historico": {
+                "total_transacionado": 149870.30600000007,
+                "qtde_operacoes": 13,
+                "canais_usados": {
+                    "ted": 6,
+                    "boleto": 4,
+                    "cartao": 2,
+                    "especie": 1
+                }
+            },
+            "operacoes_dia": null,
+            "perfil_canal": {
+                "ted": 0.46153846153846156,
+                "boleto": 0.3076923076923077,
+                "cartao": 0.15384615384615385,
+                "especie": 0.07692307692307693
+            }
+        }
+    },
+    {
+        "cliente_id": "CLI-001",
+        "resultado": {
+            "historico": {
+                "total_transacionado": 47947.80999999999,
+                "qtde_operacoes": 10,
+                "canais_usados": {
+                    "ted": 4,
+                    "cartao": 3,
+                    "especie": 1,
+                    "boleto": 1,
+                    "pix": 1
+                }
+            },
+            "operacoes_dia": null,
+            "perfil_canal": {
+                "ted": 0.4,
+                "cartao": 0.3,
+                "especie": 0.1,
+                "boleto": 0.1,
+                "pix": 0.1
+            }
+        }
+    },
+    {
+        "cliente_id": "CLI-013",
+        "resultado": {
+            "historico": {
+                "total_transacionado": 81730.98999999999,
+                "qtde_operacoes": 10,
+                "canais_usados": {
+                    "pix": 4,
+                    "ted": 3,
+                    "cartao": 1,
+                    "boleto": 1,
+                    "especie": 1
+                }
+            },
+            "operacoes_dia": null,
+            "perfil_canal": {
+                "pix": 0.4,
+                "ted": 0.3,
+                "cartao": 0.1,
+                "boleto": 0.1,
+                "especie": 0.1
+            }
+        }
+    },
+    {
+        "cliente_id": "CLI-021",
+        "resultado": {
+            "historico": {
+                "total_transacionado": 39761.63,
+                "qtde_operacoes": 10,
+                "canais_usados": {
+                    "especie": 4,
+                    "cartao": 2,
+                    "boleto": 2,
+                    "ted": 2
+                }
+            },
+            "operacoes_dia": null,
+            "perfil_canal": {
+                "especie": 0.4,
+                "cartao": 0.2,
+                "boleto": 0.2,
+                "ted": 0.2
+            }
+        }
+    },
+    {
+        "cliente_id": "CLI-022",
+        "resultado": {
+            "historico": {
+                "total_transacionado": 62437.918000000005,
+                "qtde_operacoes": 11,
+                "canais_usados": {
+                    "especie": 5,
+                    "cartao": 2,
+                    "ted": 2,
+                    "pix": 1,
+                    "boleto": 1
+                }
+            },
+            "operacoes_dia": null,
+            "perfil_canal": {
+                "especie": 0.45454545454545453,
+                "cartao": 0.18181818181818182,
+                "ted": 0.18181818181818182,
+                "pix": 0.09090909090909091,
+                "boleto": 0.09090909090909091
+            }
+        }
+    },
+    {
+        "cliente_id": "CLI-024",
+        "resultado": {
+            "historico": {
+                "total_transacionado": 104854.93400000001,
+                "qtde_operacoes": 11,
+                "canais_usados": {
+                    "especie": 3,
+                    "boleto": 3,
+                    "ted": 3,
+                    "pix": 1,
+                    "cartao": 1
+                }
+            },
+            "operacoes_dia": null,
+            "perfil_canal": {
+                "especie": 0.2727272727272727,
+                "boleto": 0.2727272727272727,
+                "ted": 0.2727272727272727,
+                "pix": 0.09090909090909091,
+                "cartao": 0.09090909090909091
+            }
+        }
+    },
+    {
+        "cliente_id": "CLI-030",
+        "resultado": {
+            "historico": {
+                "total_transacionado": 117780.88599999998,
+                "qtde_operacoes": 9,
+                "canais_usados": {
+                    "pix": 3,
+                    "ted": 2,
+                    "especie": 2,
+                    "boleto": 1,
+                    "cartao": 1
+                }
+            },
+            "operacoes_dia": null,
+            "perfil_canal": {
+                "pix": 0.3333333333333333,
+                "ted": 0.2222222222222222,
+                "especie": 0.2222222222222222,
+                "boleto": 0.1111111111111111,
+                "cartao": 0.1111111111111111
+            }
+        }
+    },
+    {
+        "cliente_id": "CLI-007",
+        "resultado": {
+            "historico": {
+                "total_transacionado": 58601.43000000001,
+                "qtde_operacoes": 11,
+                "canais_usados": {
+                    "especie": 3,
+                    "ted": 3,
+                    "boleto": 2,
+                    "cartao": 2,
+                    "pix": 1
+                }
+            },
+            "operacoes_dia": null,
+            "perfil_canal": {
+                "especie": 0.2727272727272727,
+                "ted": 0.2727272727272727,
+                "boleto": 0.18181818181818182,
+                "cartao": 0.18181818181818182,
+                "pix": 0.09090909090909091
+            }
+        }
+    }
+]

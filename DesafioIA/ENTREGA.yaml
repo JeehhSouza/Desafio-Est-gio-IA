@@ -1,0 +1,47 @@
+candidato: Jenneffer Souza Bolonheze
+modelo_usado: gemini-2.0-flash  # ajuste conforme o modelo que usou
+provedor: google-ai-studio      # ajuste conforme seu provedor
+horas_dedicadas: 20             # estime as horas que você dedicou
+
+nivel_1:
+  limpeza_dados: 
+    status: completo
+    onde: "nivel_1/nivel_1.ipynb, células 2 a 10"
+  regras_pandas:
+    status: completo
+    onde: "nivel_1/nivel_1.ipynb, células 11 a 15"
+  validacao_regras:
+    status: completo
+    onde: "nivel_1/nivel_1.ipynb, células 20 a 25"
+  saida_estruturada:
+    status: completo
+    onde: "nivel_1/nivel_1.ipynb, células 26 a 30"
+  comparacao_prompts:
+    status: parcial
+    plano: "docs/DECISOES.md#6-uso-de-ia--llm"
+
+nivel_2:
+  regras_em_escala:
+    status: completo
+    onde: "nivel_2/nivel_2.ipynb, células 2 a 8"
+  ferramentas:
+    status: completo
+    onde: "nivel_2/tools.py"
+  agente:
+    status: completo
+    onde: "nivel_2/agente.py"
+  lote:
+    status: completo
+    onde: "nivel_2/nivel_2.ipynb, célula 15, outputs/resultados_lote.json"
+  confronto:
+    status: parcial
+    plano: "docs/DECISOES.md#4-análise-do-confronto"
+
+nivel_3:
+  trilha_escolhida: multiagente
+  status: parcial
+  plano: "docs/DECISOES.md#5-próximos-passos--melhorias"
+
+docs:
+  DECISOES.md: completo
+  USO_DE_IA.md: parcial
